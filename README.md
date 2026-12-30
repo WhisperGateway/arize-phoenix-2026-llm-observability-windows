@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Arize Phoenix 2026 logo" width="96"></p>
 <h1 align="center">Arize Phoenix 2026</h1>
 <p align="center">Self-hosted platform to trace, evaluate and improve AI agents: OpenTelemetry traces, live evaluators, datasets, experiments and a prompt playground</p>
+<p align="center"><b>Arize Phoenix 2026 23.5.0 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Elastic%20License%202.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -157,6 +158,14 @@ Yes. Server and UI are local, and with a local Ollama or vLLM server as the judg
 All three come from the project's own README assets in the Arize-ai/phoenix repository. The first is a trace of a support agent showing the span tree, a failed tool call and its evaluation scores; the second is the Evaluators tab with queue, lag and per-evaluator results; the third shows PXI open beside traces filtered to failed answers.
 
 </details>
+
+<details>
+<summary>Where can I download Arize Phoenix 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Arize Phoenix 2026 23.5.0 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: arize phoenix 2026 free download, arize phoenix 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
