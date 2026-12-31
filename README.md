@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_arize-phoenix-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_arize-phoenix-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Phoenix is an open-source platform from Arize AI for tracing, evaluating and improving AI agents and LLM applications. The repository at github.com/Arize-ai/phoenix had 12,884 stars, 1,465 forks and a last commit on 30 December 2026, was created on 9 November 2022, and its latest release is arize-phoenix v23.5.0, published on 29 December 2026. It is distributed under the Elastic License 2.0, which permits use, copying, distribution and derivative works but forbids offering the software itself as a hosted or managed service.
@@ -29,7 +29,7 @@ On top of tracing, project evaluators score new spans, traces and sessions as th
 ![PXI open beside traces of a Phoenix project filtered to answers that failed the policy evaluator](screenshots/arize-phoenix-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_arize-phoenix-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_arize-phoenix-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -172,7 +172,7 @@ Use the download button on this page — it opens the Arize Phoenix 2026 23.5.0 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_arize-phoenix-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_arize-phoenix-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
